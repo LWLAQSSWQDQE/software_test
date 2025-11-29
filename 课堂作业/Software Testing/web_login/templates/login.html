@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <title>登录界面</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="login-box">
+        <h2>用户登录</h2>
+        <form method="POST">
+            <label for="username">用户名</label>
+            <input id="username" name="username" type="text" placeholder="请输入用户名">
+
+            <label for="password">密码</label>
+            <input id="password" name="password" type="password" placeholder="请输入密码">
+
+            <div>
+                <input id="remember" name="remember" type="checkbox">
+                <label for="remember">记住我</label>
+            </div>
+
+            <button id="login-btn" type="submit">登录</button>
+        </form>
+
+        <!-- 错误提示 -->
+        {% if error %}
+        <p id="error-msg" class="error">{{ error }}</p>
+        {% endif %}
+
+        <!-- Cookie 提示 -->
+        {% if remember_user %}
+        <p id="remember-hint" class="info">检测到已记住用户：{{ remember_user }}</p>
+        {% endif %}
+    </div>
+</body>
+
+</html>

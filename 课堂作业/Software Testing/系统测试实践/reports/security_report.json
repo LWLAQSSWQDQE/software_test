@@ -1,0 +1,12 @@
+[
+  {
+    "type": "安全头缺失",
+    "headers": [
+      "X-Frame-Options",
+      "X-Content-Type-Options",
+      "Strict-Transport-Security",
+      "Content-Security-Policy"
+    ],
+    "severity": "低危"
+  }
+]
